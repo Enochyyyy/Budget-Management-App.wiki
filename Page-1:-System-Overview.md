@@ -10,7 +10,7 @@ Architecture
 
 The system adopts a Model–View–Controller (MVC) pattern to ensure modularity, testability, and scalability. The backend is built with Node.js and Express, the frontend uses HTML/CSS/JS, and data persistence is managed through PostgreSQL.
 
-Key Technologies
+Key Technologies include —
 
 Frontend: HTML, CSS, JavaScript
 
